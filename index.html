@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Configurações básicas da página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Landing page minimalista e moderna">
+    <title>Landing Page Minimalista</title>
+    
+    <!-- Link para o arquivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Importação de fonte do Google Fonts para tipografia moderna -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cabeçalho da página com navegação -->
+    <header class="header">
+        <nav class="nav container">
+            <!-- Logo ou nome da marca -->
+            <div class="logo">
+                <a href="#home">Minimal</a>
+            </div>
+            
+            <!-- Menu de navegação -->
+            <ul class="nav-menu">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Seção principal (Hero) - primeira impressão do visitante -->
+    <section id="home" class="hero">
+        <div class="hero-content container">
+            <!-- Título principal - deve ser impactante e claro -->
+            <h1 class="hero-title">Design Minimalista</h1>
+            
+            <!-- Subtítulo ou descrição - explica o valor da proposta -->
+            <p class="hero-subtitle">
+                Simplicidade e elegância em cada detalhe. 
+                Criamos experiências que importam.
+            </p>
+            
+            <!-- Botão de ação principal (CTA - Call To Action) -->
+            <a href="#contato" class="btn btn-primary">Começar Agora</a>
+        </div>
+    </section>
+
+    <!-- Seção sobre - apresenta a empresa/produto -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <!-- Título da seção -->
+            <h2 class="section-title">Sobre Nós</h2>
+            
+            <!-- Texto descritivo -->
+            <p class="section-text">
+                Acreditamos que menos é mais. Nosso trabalho é focado em criar 
+                soluções elegantes e funcionais, priorizando a experiência do usuário 
+                e a clareza na comunicação. Cada projeto é pensado para ser simples, 
+                intuitivo e eficiente.
+            </p>
+        </div>
+    </section>
+
+    <!-- Seção de serviços/características - destaca os principais benefícios -->
+    <section id="servicos" class="services">
+        <div class="container">
+            <h2 class="section-title">Nossos Serviços</h2>
+            
+            <!-- Grid de cards com os serviços - layout responsivo -->
+            <div class="services-grid">
+                <!-- Card 1 - Design -->
+                <div class="service-card">
+                    <!-- Ícone visual para identificar o serviço -->
+                    <div class="service-icon">🎨</div>
+                    <h3 class="service-title">Design</h3>
+                    <p class="service-text">
+                        Criamos designs limpos e funcionais que comunicam 
+                        sua mensagem de forma clara e eficiente.
+                    </p>
+                </div>
+                
+                <!-- Card 2 - Desenvolvimento -->
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3 class="service-title">Desenvolvimento</h3>
+                    <p class="service-text">
+                        Desenvolvemos soluções web modernas e responsivas, 
+                        sempre pensando na melhor experiência do usuário.
+                    </p>
+                </div>
+                
+                <!-- Card 3 - Performance -->
+                <div class="service-card">
+                    <div class="service-icon">🚀</div>
+                    <h3 class="service-title">Performance</h3>
+                    <p class="service-text">
+                        Otimizamos cada detalhe para garantir velocidade 
+                        e eficiência em todas as plataformas.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de contato/CTA - convida o usuário a entrar em contato -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <p class="section-text">
+                Pronto para começar seu projeto? Vamos conversar.
+            </p>
+            
+            <!-- Formulário de contato -->
+            <form class="contact-form">
+                <!-- Campo de nome -->
+                <input 
+                    type="text" 
+                    class="form-input" 
+                    placeholder="Seu nome" 
+                    required
+                >
+                
+                <!-- Campo de email -->
+                <input 
+                    type="email" 
+                    class="form-input" 
+                    placeholder="Seu email" 
+                    required
+                >
+                
+                <!-- Campo de mensagem - textarea para textos maiores -->
+                <textarea 
+                    class="form-input form-textarea" 
+                    placeholder="Sua mensagem" 
+                    rows="5" 
+                    required
+                ></textarea>
+                
+                <!-- Botão de envio do formulário -->
+                <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Rodapé da página - informações finais -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Minimal. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>

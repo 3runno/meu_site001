@@ -1,0 +1,359 @@
+/* ============================================
+   RESET E CONFIGURAÇÕES GLOBAIS
+   ============================================ */
+
+/* Remove margens e paddings padrão de todos os elementos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 
+   box-sizing: border-box faz com que o padding e border 
+   sejam incluídos na largura/altura total do elemento,
+   facilitando o cálculo de dimensões
+*/
+
+/* ============================================
+   🎨 ALTERE AQUI: FONTE E CORES PRINCIPAIS
+   ============================================ */
+
+/* Estilização do corpo da página */
+body {
+    /* 🔤 FONTE: Mude 'Inter' para outra fonte (ex: 'Poppins', 'Roboto') */
+    /* Se mudar a fonte, atualize também o link no HTML (linha 16) */
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    
+    /* 🎨 COR DO TEXTO PRINCIPAL: Mude #2c2c2c para outra cor (ex: #1e3a8a para azul) */
+    color: #2c2c2c; /* Cor de texto principal - cinza escuro */
+    
+    /* 🎨 COR DE FUNDO: Mude #ffffff para outra cor (ex: #f8f9fa para cinza claro) */
+    background: #ffffff; /* Fundo branco - característica minimalista */
+    
+    line-height: 1.6; /* Espaçamento entre linhas para melhor legibilidade */
+    font-size: 16px; /* 📏 TAMANHO DA FONTE BASE: Ajuste conforme necessário */
+}
+
+/* ============================================
+   UTILITÁRIOS
+   ============================================ */
+
+/* Container centralizado com largura máxima */
+.container {
+    width: 90%; /* 90% da largura da tela */
+    max-width: 1200px; /* Largura máxima para telas grandes */
+    margin: 0 auto; /* Centraliza horizontalmente */
+    padding: 0 20px; /* Padding lateral para espaçamento */
+}
+
+/* ============================================
+   HEADER / NAVEGAÇÃO
+   ============================================ */
+
+.header {
+    background: #ffffff;
+    border-bottom: 1px solid #e8e8e8; /* Linha sutil separando header do conteúdo */
+    padding: 20px 0;
+    position: sticky; /* Fixa o header no topo ao rolar a página */
+    top: 0;
+    z-index: 1000; /* Garante que fique acima de outros elementos */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02); /* Sombra muito sutil */
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between; /* Espaça logo e menu nas extremidades */
+    align-items: center; /* Alinha verticalmente ao centro */
+}
+
+.logo a {
+    font-size: 24px;
+    font-weight: 600;
+    color: #2c2c2c;
+    text-decoration: none;
+    letter-spacing: -0.5px; /* Espaçamento entre letras mais apertado */
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none; /* Remove os pontos da lista */
+    gap: 40px; /* Espaçamento entre itens do menu */
+}
+
+.nav-menu a {
+    color: #666; /* Cor cinza para links */
+    text-decoration: none;
+    font-weight: 400;
+    transition: color 0.3s ease; /* Transição suave ao passar o mouse */
+    font-size: 15px;
+}
+
+/* Efeito hover nos links do menu */
+.nav-menu a:hover {
+    color: #2c2c2c; /* Escurece ao passar o mouse */
+}
+
+/* ============================================
+   HERO SECTION (Seção Principal)
+   ============================================ */
+
+.hero {
+    /* 🎨 GRADIENTE DO HERO: Mude as cores do gradiente aqui */
+    /* Exemplo azul: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%) */
+    /* Exemplo roxo: linear-gradient(135deg, #a855f7 0%, #7c3aed 100%) */
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); /* Gradiente sutil */
+    padding: 150px 0; /* Espaçamento vertical generoso */
+    text-align: center; /* Centraliza o conteúdo */
+}
+
+.hero-content {
+    max-width: 700px; /* Limita largura do conteúdo para melhor leitura */
+    margin: 0 auto;
+}
+
+.hero-title {
+    font-size: 56px;
+    font-weight: 700;
+    color: #2c2c2c;
+    margin-bottom: 24px;
+    letter-spacing: -1.5px; /* Espaçamento negativo para título mais compacto */
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: 20px;
+    color: #666;
+    margin-bottom: 40px;
+    line-height: 1.6;
+    font-weight: 300;
+}
+
+/* ============================================
+   BOTÕES
+   ============================================ */
+
+.btn {
+    display: inline-block;
+    padding: 16px 32px;
+    text-decoration: none;
+    border-radius: 4px; /* Bordas levemente arredondadas */
+    font-weight: 500;
+    transition: all 0.3s ease; /* Transição suave para todas as propriedades */
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-primary {
+    /* 🎨 COR DO BOTÃO: Mude #2c2c2c para a cor desejada (ex: #3b82f6 para azul) */
+    background: #2c2c2c; /* Fundo preto/cinza escuro */
+    color: #ffffff;
+}
+
+/* Efeito hover no botão */
+.btn-primary:hover {
+    /* 🎨 COR DO BOTÃO NO HOVER: Use uma cor mais escura que a cor do botão */
+    background: #1a1a1a; /* Escurece um pouco ao passar o mouse */
+    transform: translateY(-2px); /* Levanta levemente o botão */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Adiciona sombra */
+}
+
+/* ============================================
+   SEÇÕES GENÉRICAS
+   ============================================ */
+
+.about,
+.services,
+.contact {
+    padding: 100px 0; /* Espaçamento vertical generoso entre seções */
+}
+
+.section-title {
+    font-size: 42px;
+    font-weight: 600;
+    color: #2c2c2c;
+    text-align: center;
+    margin-bottom: 24px;
+    letter-spacing: -1px;
+}
+
+.section-text {
+    font-size: 18px;
+    color: #666;
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+/* ============================================
+   SEÇÃO DE SERVIÇOS
+   ============================================ */
+
+.services {
+    /* 🎨 COR DE FUNDO DA SEÇÃO SERVIÇOS: Mude #fafafa para outra cor */
+    background: #fafafa; /* Fundo levemente acinzentado para diferenciar */
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    /* 
+       Cria um grid responsivo:
+       - repeat: repete o padrão
+       - auto-fit: ajusta automaticamente o número de colunas
+       - minmax(300px, 1fr): cada coluna tem no mínimo 300px e no máximo 1fr (fração igual)
+    */
+    gap: 40px; /* Espaçamento entre os cards */
+    margin-top: 60px;
+}
+
+.service-card {
+    background: #ffffff;
+    padding: 40px 30px;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #f0f0f0; /* Borda muito sutil */
+}
+
+/* Efeito hover nos cards */
+.service-card:hover {
+    transform: translateY(-5px); /* Levanta o card */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Adiciona sombra */
+}
+
+.service-icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.service-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #2c2c2c;
+    margin-bottom: 16px;
+}
+
+.service-text {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.7;
+}
+
+/* ============================================
+   FORMULÁRIO DE CONTATO
+   ============================================ */
+
+.contact-form {
+    max-width: 600px;
+    margin: 60px auto 0;
+    display: flex;
+    flex-direction: column; /* Empilha os campos verticalmente */
+    gap: 20px; /* Espaçamento entre campos */
+}
+
+.form-input {
+    padding: 16px 20px;
+    border: 1px solid #e0e0e0; /* Borda sutil */
+    border-radius: 4px;
+    font-size: 16px;
+    font-family: inherit; /* Herda a fonte do body */
+    transition: border-color 0.3s ease;
+    background: #ffffff;
+    color: #2c2c2c;
+}
+
+/* Remove o outline padrão e adiciona borda ao focar */
+.form-input:focus {
+    outline: none; /* Remove o contorno padrão do navegador */
+    border-color: #2c2c2c; /* Escurece a borda ao focar */
+}
+
+.form-textarea {
+    resize: vertical; /* Permite redimensionar apenas verticalmente */
+    min-height: 120px;
+}
+
+/* Placeholder com cor mais suave */
+.form-input::placeholder {
+    color: #999;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+
+.footer {
+    /* 🎨 COR DE FUNDO DO FOOTER: Mude #2c2c2c para a cor desejada */
+    background: #2c2c2c; /* Fundo escuro */
+    color: #ffffff;
+    padding: 40px 0;
+    text-align: center;
+    font-size: 14px;
+    /* 🎨 COR DO TEXTO DO FOOTER: Mude #999 para outra cor */
+    color: #999; /* Texto em cinza claro */
+}
+
+/* ============================================
+   RESPONSIVIDADE (Mobile First)
+   ============================================ */
+
+/* Tablets e telas menores */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 42px; /* Reduz tamanho do título */
+    }
+    
+    .hero-subtitle {
+        font-size: 18px;
+    }
+    
+    .section-title {
+        font-size: 32px;
+    }
+    
+    .nav-menu {
+        gap: 24px; /* Reduz espaçamento do menu */
+    }
+    
+    .services-grid {
+        grid-template-columns: 1fr; /* Uma coluna em telas menores */
+    }
+}
+
+/* Smartphones */
+@media (max-width: 480px) {
+    .hero {
+        padding: 100px 0; /* Reduz padding vertical */
+    }
+    
+    .hero-title {
+        font-size: 32px;
+    }
+    
+    .hero-subtitle {
+        font-size: 16px;
+    }
+    
+    .section-title {
+        font-size: 28px;
+    }
+    
+    .nav-menu {
+        gap: 16px;
+        font-size: 14px;
+    }
+    
+    .about,
+    .services,
+    .contact {
+        padding: 60px 0; /* Reduz espaçamento das seções */
+    }
+    
+    .btn {
+        padding: 14px 28px;
+        font-size: 15px;
+    }
+}
